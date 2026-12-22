@@ -23,7 +23,7 @@
 - Auditoria, backup, temas de cores, avatares e demonstração guiada com dados fictícios
 
 ## Como usar
-Abra o link acima, ou baixe `lia-v1.0.1.html` na página de Releases e abra no navegador. Não precisa instalar nada.
+Abra o link acima, ou baixe o `.html` da versão mais recente na página de Releases e abra no navegador. Não precisa instalar nada.
 
 ## Segurança, MFA e LGPD
 - Os dados ficam no navegador de cada computador; nada é enviado para um servidor.

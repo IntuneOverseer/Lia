@@ -25,7 +25,7 @@
 - Audit trail, backup, color themes, avatars and a guided demo with fictitious data
 
 ## Usage
-Open the link above, or download `lia-v1.0.1.html` from Releases and open it in a browser. No installation.
+Open the link above, or download the `.html` from the latest version on Releases and open it in a browser. No installation.
 
 ## Security, MFA and privacy
 - Data stays in each computer's browser; nothing is sent to a server.
