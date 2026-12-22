@@ -3,6 +3,8 @@
 <p align="center">Do currículo à entrevista, com o motivo de cada nota.</p>
 <p align="center"><a href="https://intuneoverseer.github.io/Lia/"><b>Abrir a Lia no navegador</b></a> · <a href="README.en.md">English</a></p>
 
+> **A decisão é do recrutador.** A Lia compara palavras para apoiar a triagem e pode deixar passar termos escritos de outro jeito. Ela não aprova nem reprova ninguém.
+
 [![Tela de entrada](img/login.png)](https://intuneoverseer.github.io/Lia/)
 
 | Painel | Candidatos |
@@ -28,7 +30,7 @@ Abra o link acima, ou baixe `lia-v1.0.1.html` na página de Releases e abra no n
 - Há senha opcional, ligada em Configurações. Sem ela o acesso é livre.
 - A Lia **não faz MFA sozinha** e o link público do GitHub Pages não exige login. Para usar com MFA, hospede o arquivo no seu ambiente, atrás do login da empresa (por exemplo, Microsoft Entra ID ou Google Workspace). Isso protege o acesso à página.
 - Currículos são dados pessoais: defina quem usa o computador e por quanto tempo guardar os arquivos.
-- A nota é por regras e pode não reconhecer sinônimos. A decisão é sempre de uma pessoa.
+- A nota é por regras: reconhece alguns sinônimos, mas não todos. A decisão final é sempre do recrutador.
 
 ## Licença
 Uso gratuito, inclusive em empresas, mantendo o nome Lia, o ícone e os créditos, sem colocar logotipo de empresa. Veja [LICENSE](LICENSE).

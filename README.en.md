@@ -3,6 +3,8 @@
 <p align="center">From resume to interview, with the reason behind every score.</p>
 <p align="center"><a href="https://intuneoverseer.github.io/Lia/"><b>Open Lia in your browser</b></a> · <a href="README.md">Português</a></p>
 
+> **The recruiter decides.** Lia matches words to support screening and may miss terms written differently. It does not approve or reject anyone.
+
 [![Sign-in screen](img/login.png)](https://intuneoverseer.github.io/Lia/)
 
 | Dashboard | Candidates |
@@ -30,7 +32,7 @@ Open the link above, or download `lia-v1.0.1.html` from Releases and open it in 
 - There is an optional password, enabled in Settings. Without it access is open.
 - Lia **does not provide MFA by itself**, and the public GitHub Pages link requires no sign-in. To use MFA, host the file in your own environment behind your company sign-in (for example Microsoft Entra ID or Google Workspace). This protects access to the page.
 - Resumes are personal data (LGPD/GDPR): control who uses the computer and how long files are kept.
-- Rule-based scoring may miss synonyms. A person always decides.
+- Rule-based scoring recognizes some synonyms, not all. The recruiter always makes the final decision.
 
 ## License
 Free to use, including in companies, as long as the name Lia, the icon and the credits stay, and no company logo is added. See [LICENSE](LICENSE).
