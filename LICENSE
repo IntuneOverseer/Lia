@@ -1,0 +1,26 @@
+Lia License 1.0 (based on the MIT License, with additional conditions)
+Copyright (c) 2026 William Da Silva Santos (KaLeK)
+
+PORTUGUÊS
+É permitido, gratuitamente, a qualquer pessoa ou empresa, usar, copiar, modificar e
+distribuir este software, desde que:
+1. este aviso de direitos autorais e esta licença acompanhem todas as cópias;
+2. os créditos ao autor permaneçam visíveis dentro do sistema;
+3. o nome "Lia" e o ícone não sejam alterados ou substituídos;
+4. não seja colocado logotipo de empresa no sistema.
+O SOFTWARE É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER TIPO. O AUTOR NÃO
+RESPONDE POR DANOS OU RECLAMAÇÕES DECORRENTES DO SEU USO.
+
+ENGLISH
+Permission is granted, free of charge, to any person or company to use, copy, modify and
+distribute this software, provided that:
+1. this copyright notice and license are included in all copies;
+2. the author's credits remain visible inside the system;
+3. the name "Lia" and the icon are not changed or replaced;
+4. no company logo is added to the system.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS NOT LIABLE
+FOR ANY CLAIM OR DAMAGES ARISING FROM ITS USE.
+
+Bundled third-party libraries and fonts keep their own licenses: pdf.js (Apache-2.0),
+mammoth (BSD-2-Clause), ExcelJS (MIT), jsPDF (MIT), Dancing Script and Plus Jakarta Sans
+(SIL Open Font License 1.1).
