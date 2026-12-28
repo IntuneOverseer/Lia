@@ -13,7 +13,24 @@
 
 [![Ficha do candidato](img/candidato.png)](https://intuneoverseer.github.io/Lia/)
 
-![Avatars](img/avatares.png)
+## Novidades da v2.1.0
+- Visual novo na entrada e por dentro, com três temas suaves e efeitos em tempo real na tela de login
+- Sistema inteiro em **português e inglês** (vagas, requisitos e currículos ficam no idioma em que foram escritos)
+- **Criar currículo manualmente** e editar os currículos fictícios antes de avaliar
+- Passo a passo "Como enviar um currículo" e demonstração animada em "Começar agora"
+- Avatar aleatório
+
+| Tema Azul | Tema Verde |
+|---|---|
+| ![Tema Azul](img/login-azul.png) | ![Tema Verde](img/login-verde.png) |
+
+![Como enviar um currículo](img/como-enviar.png)
+
+![Criar currículo manualmente](img/curriculo.png)
+
+![Entrada em inglês](img/login-en.png)
+
+![Avatares](img/avatares.png)
 
 ## O que faz
 - Perfis de cargos prontos, com criação e edição de profissões e publicação de vagas
@@ -34,5 +51,7 @@ Abra o link acima, ou baixe o `.html` da versão mais recente na página de Rele
 
 ## Licença
 Uso gratuito, inclusive em empresas, mantendo o nome Lia, o ícone e os créditos, sem colocar logotipo de empresa. Veja [LICENSE](LICENSE).
+
+**Sobre a imagem:** a personagem Lia não existe. A foto foi gerada por inteligência artificial, apenas como ilustração.
 
 Criada por **William Santos (KaLeK)**.
